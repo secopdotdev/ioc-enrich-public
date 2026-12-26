@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.uv/
+dist/
+build/
+
+# Tooling caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.pyright/
+.coverage
+coverage.xml
+htmlcov/
+
+# Secrets / API keys — never commit
+.env
+.env.*
+!.env.example
+
+# Enrichment cache + reports (may contain IOCs / case context)
+.cache/
+*.cache
+ioc-report*.json
+ioc-report*.csv
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
